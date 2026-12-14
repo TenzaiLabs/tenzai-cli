@@ -18,4 +18,4 @@ trap 'rm -f "$tmp_script"' EXIT
 trap 'exit 1' HUP INT TERM
 
 curl --proto '=https' --tlsv1.2 -sSf "$INSTALLER_URL" -o "$tmp_script"
-sh "$tmp_script" "$@"
+sh "$tmp_script" --component cli "$@"
